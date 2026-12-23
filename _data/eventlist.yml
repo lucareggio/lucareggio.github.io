@@ -3,6 +3,12 @@
   url: https://latd2027.uni-eszterhazy.hu/
   place: Eger
   date: 28 June - 2 July 2027 
+  
+- title: Category Theory 2027
+  upcoming: 1
+  url: https://categorytheory2027.github.io/
+  place: Patras
+  date: 21-26 June 2027   
 
 - title: Bernhard Banaschewski Centennial Conference
   upcoming: 1
@@ -11,7 +17,7 @@
   date: 11-14 January 2027
 
 - title: XXIX Incontro di Logica AILA
-  upcoming: 1
+  upcoming: 0
   url: https://aila2026.github.io/
   place: Roma
   date: 14-18 September 2026 
